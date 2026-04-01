@@ -1012,7 +1012,7 @@
     <script>
         // ⚠️ REPLACE THIS WITH YOUR GOOGLE APPS SCRIPT WEB APP URL
         // Follow the setup instructions below to get your URL
-        const SCRIPT_URL = 'PASTE_YOUR_GOOGLE_APPS_SCRIPT_URL_HERE';
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz6B6InAklpeY9wC_JZFsm9BAM_WRaBb_XV6eRFedEvJj3nBATW9mJ2WzmssFO8F9N7_w/exec';
 
         // ===== HERO BACKGROUND SLIDER =====
         let heroSlideIndex = 1;
